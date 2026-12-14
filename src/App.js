@@ -1,11 +1,12 @@
 import './App.css';
 import me from './assets/me.jpg';
+import ClaplyPic from './assets/ClaplyPic.jpg';
 import LOLStatTrackerPic from './assets/LOLStatTrackerPic.PNG';
 import NBALineupsPic from './assets/NBALineupsPic.png';
 import Contact from './components/Contact'
 import $ from 'jquery';
 import Project from './components/Project';
-import resume from './assets/LeissAminiResume.pdf'
+import resume from './assets/Leiss_Amini_Resume.pdf'
 function App() {
 
   //Dynamic Fixed Navigation Bar
@@ -102,31 +103,43 @@ function App() {
             <div className="col-xl p-5 m-2 bd-highlight d-flex flex-column justify-content-center align-items-center">
               <img src={me} width="300px" className="rounded" alt="A picture of me"></img>
               <h2 className="font-weight-bold text-center pt-3">Who's Leiss?</h2>
-              <p className="text-center description">I was born and raised in Germany until I moved to California, Orange County in July of 2014. Fighting adversity and beating the odds, my family and I are still pursuing the American Dream. I am currently a Junior at the California State University Fullerton as a Computer Science Major. </p>
+              <p className="text-center description">I was born and raised in Germany until I moved to California, Orange County in July of 2014. Fighting adversity and beating the odds, my family and I are still pursuing the American Dream. I graduate with a bachelor's degree in Computer Science from CSU Fullerton in December 2026. I am the co-founder and lead software engineer of Claply, a live app with 100+ users.</p>
             </div>
             <div className="col-xl d-flex flex-column bd-highlight justify-content-center w-100 deviceAdjustment" >
               
               <div className="progress progressHeight" >
                 <div className="progress-bar bg-info font-weight-bold w-15" role="progressbar" aria-valuenow="25"
-                  aria-valuemin="0" aria-valuemax="100">C++</div>
-                <div className="progress-bar font-weight-bold text-right pr-5 w-75 progressFont" role="progressbar"
-                  aria-valuenow="25" aria-valuemin="0" aria-valuemax="100" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="500">90%</div>
+                  aria-valuemin="0" aria-valuemax="100">JavaScript</div>
+                <div className="progress-bar font-weight-bold text-right pr-5 w-70 progressFont" role="progressbar"
+                  aria-valuenow="25" aria-valuemin="0" aria-valuemax="100" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="500">85%</div>
               </div>
               <div className="progress mt-4 progressHeight" >
                 <div className="progress-bar bg-info font-weight-bold w-15" role="progressbar" aria-valuenow="25"
-                  aria-valuemin="0" aria-valuemax="100">Swift</div>
-                <div className="progress-bar font-weight-bold text-right pr-5 w-65 progressFont" role="progressbar"
-                  aria-valuenow="25" aria-valuemin="0" aria-valuemax="100" data-aos="zoom-in" data-aos-duration="1200" data-aos-delay="600">80%</div>
+                  aria-valuemin="0" aria-valuemax="100">Python</div>
+                <div className="progress-bar font-weight-bold text-right pr-5 w-70 progressFont" role="progressbar"
+                  aria-valuenow="25" aria-valuemin="0" aria-valuemax="100" data-aos="zoom-in" data-aos-duration="1200" data-aos-delay="600">85%</div>
+              </div>
+              <div className="progress mt-4 progressHeight" >
+                <div className="progress-bar bg-info font-weight-bold w-15" role="progressbar" aria-valuenow="25"
+                  aria-valuemin="0" aria-valuemax="100">Dart</div>
+                <div className="progress-bar font-weight-bold text-right pr-5 w-70 progressFont" role="progressbar"
+                  aria-valuenow="25" aria-valuemin="0" aria-valuemax="100" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="700">85%</div>
               </div>
               <div className="progress mt-4 progressHeight" >
                 <div className="progress-bar bg-info font-weight-bold w-15" role="progressbar" aria-valuenow="25"
                   aria-valuemin="0" aria-valuemax="100">HTML</div>
                 <div className="progress-bar font-weight-bold text-right pr-5 w-65 progressFont" role="progressbar"
-                  aria-valuenow="25" aria-valuemin="0" aria-valuemax="100" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="700">80%</div>
+                  aria-valuenow="25" aria-valuemin="0" aria-valuemax="100" data-aos="zoom-in" data-aos-duration="1800" data-aos-delay="800">80%</div>
               </div>
               <div className="progress mt-4 progressHeight" >
                 <div className="progress-bar bg-info font-weight-bold w-15" role="progressbar" aria-valuenow="25"
                   aria-valuemin="0" aria-valuemax="100">CSS</div>
+                <div className="progress-bar font-weight-bold text-right pr-5 w-65 progressFont" role="progressbar"
+                  aria-valuenow="25" aria-valuemin="0" aria-valuemax="100" data-aos="zoom-in" data-aos-duration="1800" data-aos-delay="800">80%</div>
+              </div>
+              <div className="progress mt-4 progressHeight" >
+                <div className="progress-bar bg-info font-weight-bold w-15" role="progressbar" aria-valuenow="25"
+                  aria-valuemin="0" aria-valuemax="100">Swift</div>
                 <div className="progress-bar font-weight-bold text-right pr-5 w-65 progressFont" role="progressbar"
                   aria-valuenow="25" aria-valuemin="0" aria-valuemax="100" data-aos="zoom-in" data-aos-duration="1800" data-aos-delay="800">80%</div>
               </div>
@@ -138,21 +151,21 @@ function App() {
               </div>
               <div className="progress mt-4 progressHeight" >
                 <div className="progress-bar bg-info font-weight-bold w-15" role="progressbar" aria-valuenow="25"
+                  aria-valuemin="0" aria-valuemax="100">C++</div>
+                <div className="progress-bar font-weight-bold text-right pr-5 w-60 progressFont" role="progressbar"
+                  aria-valuenow="25" aria-valuemin="0" aria-valuemax="100" data-aos="zoom-in" data-aos-duration="1800" data-aos-delay="800">75%</div>
+              </div>
+              <div className="progress mt-4 progressHeight" >
+                <div className="progress-bar bg-info font-weight-bold w-15" role="progressbar" aria-valuenow="25"
                   aria-valuemin="0" aria-valuemax="100">React</div>
                 <div className="progress-bar font-weight-bold text-right pr-5 w-55 progressFont" role="progressbar"
                   aria-valuenow="25" aria-valuemin="0" aria-valuemax="100" data-aos="zoom-in" data-aos-duration="1800" data-aos-delay="800">70%</div>
               </div>
               <div className="progress mt-4 progressHeight" >
                 <div className="progress-bar bg-info font-weight-bold w-15" role="progressbar" aria-valuenow="25"
-                  aria-valuemin="0" aria-valuemax="100">Javascript</div>
-                <div className="progress-bar font-weight-bold text-right pr-5 w-50 progressFont" role="progressbar"
-                  aria-valuenow="25" aria-valuemin="0" aria-valuemax="100" data-aos="zoom-in" data-aos-duration="1800" data-aos-delay="800">65%</div>
-              </div>
-              <div className="progress mt-4 progressHeight" >
-                <div className="progress-bar bg-info font-weight-bold w-15" role="progressbar" aria-valuenow="25"
-                  aria-valuemin="0" aria-valuemax="100">Python</div>
-                <div className="progress-bar font-weight-bold text-right pr-5 w-35 progressFont" role="progressbar"
-                  aria-valuenow="25" aria-valuemin="0" aria-valuemax="100" data-aos="zoom-in" data-aos-duration="1800" data-aos-delay="800">50%</div>
+                  aria-valuemin="0" aria-valuemax="100">SQL</div>
+                <div className="progress-bar font-weight-bold text-right pr-5 w-55 progressFont" role="progressbar"
+                  aria-valuenow="25" aria-valuemin="0" aria-valuemax="100" data-aos="zoom-in" data-aos-duration="1800" data-aos-delay="800">70%</div>
               </div>
             </div>
           </div>
@@ -197,10 +210,21 @@ function App() {
           <ol className="carousel-indicators mt-5">
             <li data-target="#carouselExampleIndicators" data-slide-to="0" className="active"></li>
             <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+            <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
           </ol>
           <div className="carousel-inner">
             <div className="carousel-item active">
-              <Project 
+              <Project
+              title={<span style={{color: "#00BFFF"  }}>Claply</span>}
+              pageLink="https://claply.app"
+              imgSrc={ClaplyPic}
+              infoTitle="About"
+              infoText={<>An app for teachers and coaches to create personalized student awards and send them to a whole class or team in seconds, with print or digital delivery to parents. Built the iOS and Android app, website, and backend from the ground up, 100+ users.<br /><br /><a href="https://claply.app" target="_blank" rel="noopener noreferrer">claply.app</a> | <a href="https://apps.apple.com/app/claply/id6760045662" target="_blank" rel="noopener noreferrer">App Store</a></>}
+              infoSecondTitle="Technology"
+              infoSecondText="Flutter, Dart, Riverpod, Firebase, Firestore, Node.js, 22 Cloud Functions, HTML, CSS, JavaScript, GitHub Actions CI, 1,100+ automated tests."/>
+            </div>
+            <div className="carousel-item">
+              <Project
             
             title={<span style={{color: "#00BFFF"  }}>League of Legends Stat Tracker</span>}
               imgSrc={LOLStatTrackerPic}
@@ -262,7 +286,7 @@ function App() {
           </div>
           <div data-aos="zoom-in-down" data-aos-delay="1500">
             <div>
-              <h5 className="text-center contactTitle">If you have any Questions or Inquiries please leave a Message!</h5>
+              <h5 className="text-center contactTitle">If you have any Questions or Inquiries please leave a Message or email me at <a href="mailto:leissamini03@gmail.com" style={{color: "inherit"}}>leissamini03@gmail.com</a></h5>
             </div>
             <div>
               <Contact />
@@ -282,7 +306,7 @@ function App() {
               <i class="fab fa-linkedin-in text-light"></i>
             </div>
           </a>
-          <a href={resume} download="LeissAminiResume" target="_blank" rel="noopener noreferrer">
+          <a href={resume} download="Leiss_Amini_Resume" target="_blank" rel="noopener noreferrer">
             <div class="icon d-flex flex-column justify-content-center align-items-center" id="icon-3">
               <i class="fal fa-file-user text-light"></i>
             </div>
@@ -300,7 +324,7 @@ function App() {
         </div>
         <div class="info-box">
           <div class="footnote">
-            LEISS AMINI <span class="highlight">©2024</span>
+            LEISS AMINI <span class="highlight">©2026</span>
           </div>
         </div>
       </footer>
