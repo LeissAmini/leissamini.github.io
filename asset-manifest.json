@@ -1,19 +1,20 @@
 {
   "files": {
-    "main.css": "/static/css/main.c80fd891.css",
-    "main.js": "/static/js/main.07e4e56e.js",
+    "main.css": "/static/css/main.5f65bfd0.css",
+    "main.js": "/static/js/main.6c170d5c.js",
     "static/js/787.87253c66.chunk.js": "/static/js/787.87253c66.chunk.js",
     "static/media/NBALineupsPic.png": "/static/media/NBALineupsPic.ded62669f877b99107c1.png",
     "static/media/me.jpg": "/static/media/me.e3191edd56504b177813.jpg",
     "static/media/LOLStatTrackerPic.PNG": "/static/media/LOLStatTrackerPic.1190d32931c14f98f869.PNG",
-    "static/media/LeissAminiResume.pdf": "/static/media/LeissAminiResume.ac02551aa82ec82f4278.pdf",
+    "static/media/Leiss_Amini_Resume.pdf": "/static/media/Leiss_Amini_Resume.51286bf8dd9dc20c4515.pdf",
+    "static/media/ClaplyPic.jpg": "/static/media/ClaplyPic.caa3dca71b0b1cfda4ee.jpg",
     "index.html": "/index.html",
-    "main.c80fd891.css.map": "/static/css/main.c80fd891.css.map",
-    "main.07e4e56e.js.map": "/static/js/main.07e4e56e.js.map",
+    "main.5f65bfd0.css.map": "/static/css/main.5f65bfd0.css.map",
+    "main.6c170d5c.js.map": "/static/js/main.6c170d5c.js.map",
     "787.87253c66.chunk.js.map": "/static/js/787.87253c66.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.c80fd891.css",
-    "static/js/main.07e4e56e.js"
+    "static/css/main.5f65bfd0.css",
+    "static/js/main.6c170d5c.js"
   ]
 }
